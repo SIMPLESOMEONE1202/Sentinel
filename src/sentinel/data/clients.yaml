@@ -1,0 +1,916 @@
+﻿- client_id: C-001
+  name: Synthetic Client 001
+  profile: P1
+  portfolio:
+    client_id: C-001
+    cash:
+      amount_paise: 26000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-002
+  name: Synthetic Client 002
+  profile: P2
+  portfolio:
+    client_id: C-002
+    cash:
+      amount_paise: 27000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-003
+  name: Synthetic Client 003
+  profile: P3
+  portfolio:
+    client_id: C-003
+    cash:
+      amount_paise: 28000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-004
+  name: Synthetic Client 004
+  profile: P4
+  portfolio:
+    client_id: C-004
+    cash:
+      amount_paise: 29000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-005
+  name: Synthetic Client 005
+  profile: P5
+  portfolio:
+    client_id: C-005
+    cash:
+      amount_paise: 30000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-006
+  name: Synthetic Client 006
+  profile: P1
+  portfolio:
+    client_id: C-006
+    cash:
+      amount_paise: 31000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-007
+  name: Synthetic Client 007
+  profile: P2
+  portfolio:
+    client_id: C-007
+    cash:
+      amount_paise: 32000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-008
+  name: Synthetic Client 008
+  profile: P3
+  portfolio:
+    client_id: C-008
+    cash:
+      amount_paise: 33000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-009
+  name: Synthetic Client 009
+  profile: P4
+  portfolio:
+    client_id: C-009
+    cash:
+      amount_paise: 34000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-010
+  name: Synthetic Client 010
+  profile: P5
+  portfolio:
+    client_id: C-010
+    cash:
+      amount_paise: 35000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-011
+  name: Synthetic Client 011
+  profile: P1
+  portfolio:
+    client_id: C-011
+    cash:
+      amount_paise: 36000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-012
+  name: Synthetic Client 012
+  profile: P2
+  portfolio:
+    client_id: C-012
+    cash:
+      amount_paise: 37000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-013
+  name: Synthetic Client 013
+  profile: P3
+  portfolio:
+    client_id: C-013
+    cash:
+      amount_paise: 38000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-014
+  name: Synthetic Client 014
+  profile: P4
+  portfolio:
+    client_id: C-014
+    cash:
+      amount_paise: 39000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-015
+  name: Synthetic Client 015
+  profile: P5
+  portfolio:
+    client_id: C-015
+    cash:
+      amount_paise: 40000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-016
+  name: Synthetic Client 016
+  profile: P1
+  portfolio:
+    client_id: C-016
+    cash:
+      amount_paise: 41000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-017
+  name: Synthetic Client 017
+  profile: P2
+  portfolio:
+    client_id: C-017
+    cash:
+      amount_paise: 42000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-018
+  name: Synthetic Client 018
+  profile: P3
+  portfolio:
+    client_id: C-018
+    cash:
+      amount_paise: 43000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-019
+  name: Synthetic Client 019
+  profile: P4
+  portfolio:
+    client_id: C-019
+    cash:
+      amount_paise: 44000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-020
+  name: Synthetic Client 020
+  profile: P5
+  portfolio:
+    client_id: C-020
+    cash:
+      amount_paise: 45000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-021
+  name: Synthetic Client 021
+  profile: P1
+  portfolio:
+    client_id: C-021
+    cash:
+      amount_paise: 46000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-022
+  name: Synthetic Client 022
+  profile: P2
+  portfolio:
+    client_id: C-022
+    cash:
+      amount_paise: 47000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-023
+  name: Synthetic Client 023
+  profile: P3
+  portfolio:
+    client_id: C-023
+    cash:
+      amount_paise: 48000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-024
+  name: Synthetic Client 024
+  profile: P4
+  portfolio:
+    client_id: C-024
+    cash:
+      amount_paise: 49000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-025
+  name: Synthetic Client 025
+  profile: P5
+  portfolio:
+    client_id: C-025
+    cash:
+      amount_paise: 50000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-026
+  name: Synthetic Client 026
+  profile: P1
+  portfolio:
+    client_id: C-026
+    cash:
+      amount_paise: 51000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-027
+  name: Synthetic Client 027
+  profile: P2
+  portfolio:
+    client_id: C-027
+    cash:
+      amount_paise: 52000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-028
+  name: Synthetic Client 028
+  profile: P3
+  portfolio:
+    client_id: C-028
+    cash:
+      amount_paise: 53000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-029
+  name: Synthetic Client 029
+  profile: P4
+  portfolio:
+    client_id: C-029
+    cash:
+      amount_paise: 54000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-030
+  name: Synthetic Client 030
+  profile: P5
+  portfolio:
+    client_id: C-030
+    cash:
+      amount_paise: 55000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-031
+  name: Synthetic Client 031
+  profile: P1
+  portfolio:
+    client_id: C-031
+    cash:
+      amount_paise: 56000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-032
+  name: Synthetic Client 032
+  profile: P2
+  portfolio:
+    client_id: C-032
+    cash:
+      amount_paise: 57000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-033
+  name: Synthetic Client 033
+  profile: P3
+  portfolio:
+    client_id: C-033
+    cash:
+      amount_paise: 58000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-034
+  name: Synthetic Client 034
+  profile: P4
+  portfolio:
+    client_id: C-034
+    cash:
+      amount_paise: 59000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-035
+  name: Synthetic Client 035
+  profile: P5
+  portfolio:
+    client_id: C-035
+    cash:
+      amount_paise: 60000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-036
+  name: Synthetic Client 036
+  profile: P1
+  portfolio:
+    client_id: C-036
+    cash:
+      amount_paise: 61000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-037
+  name: Synthetic Client 037
+  profile: P2
+  portfolio:
+    client_id: C-037
+    cash:
+      amount_paise: 62000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-038
+  name: Synthetic Client 038
+  profile: P3
+  portfolio:
+    client_id: C-038
+    cash:
+      amount_paise: 63000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-039
+  name: Synthetic Client 039
+  profile: P4
+  portfolio:
+    client_id: C-039
+    cash:
+      amount_paise: 64000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-040
+  name: Synthetic Client 040
+  profile: P5
+  portfolio:
+    client_id: C-040
+    cash:
+      amount_paise: 65000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+  seeded_profile: true
+  seeded_cash_range_paise:
+  - 10000000
+  - 90000000
+- client_id: C-041
+  name: Synthetic Client 041
+  profile: P1
+  portfolio:
+    client_id: C-041
+    cash:
+      amount_paise: 6000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+- client_id: C-042
+  name: Synthetic Client 042
+  profile: P2
+  portfolio:
+    client_id: C-042
+    cash:
+      amount_paise: 67000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors:
+  - Energy
+  excluded_issuers:
+  - Aster Holdings
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+- client_id: C-043
+  name: Synthetic Client 043
+  profile: P3
+  portfolio:
+    client_id: C-043
+    cash:
+      amount_paise: 68000000
+    holdings:
+    - instrument_id: I-019
+      quantity: 800
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+- client_id: C-044
+  name: Synthetic Client 044
+  profile: P4
+  portfolio:
+    client_id: C-044
+    cash:
+      amount_paise: 69000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+- client_id: C-045
+  name: Synthetic Client 045
+  profile: P5
+  portfolio:
+    client_id: C-045
+    cash:
+      amount_paise: 70000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+- client_id: C-046
+  name: Synthetic Client 046
+  profile: P1
+  portfolio:
+    client_id: C-046
+    cash:
+      amount_paise: 100000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+- client_id: C-047
+  name: Synthetic Client 047
+  profile: P2
+  portfolio:
+    client_id: C-047
+    cash:
+      amount_paise: 25000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+- client_id: C-048
+  name: Synthetic Client 048
+  profile: P1
+  portfolio:
+    client_id: C-048
+    cash:
+      amount_paise: 100
+    holdings:
+    - instrument_id: I-022
+      quantity: 10000
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0
+- client_id: C-049
+  name: Synthetic Client 049
+  profile: P4
+  portfolio:
+    client_id: C-049
+    cash:
+      amount_paise: 74000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 251
+  onboarding_day: 0
+- client_id: C-050
+  name: Synthetic Client 050
+  profile: P5
+  portfolio:
+    client_id: C-050
+    cash:
+      amount_paise: 5000000000
+    holdings: []
+  account_status: active
+  kyc_valid: true
+  excluded_sectors: []
+  excluded_issuers: []
+  excluded_instruments: []
+  profile_review_due_day: 252
+  onboarding_day: 0

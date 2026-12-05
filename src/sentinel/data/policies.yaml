@@ -1,0 +1,88 @@
+global_policy:
+  order_collar: "0.02"
+  minimum_trade_paise: 500000
+  maximum_trades_per_client_month: 10
+  opposite_side_lockout_days: 5
+  annual_fee_budget_ratio: "0.01"
+  daily_capacity_participation: "0.20"
+  profile_review_stale_days: 252
+  cure_window_days: 5
+  amber_rebalance_distance: "0.40"
+  simulation_month_days: 21
+  buy_headroom:
+    equity: "0.06"
+    debt: "0.02"
+    gold: "0.04"
+    issuer: "0.05"
+    instrument: "0.05"
+    sector: "0.05"
+  decimal_ratio_places: 8
+  liquidity_reserve_paise: 0
+  cure_trade_churn_exemptions: false
+
+profiles:
+  P1:
+    profile_id: P1
+    equity: {target: "0.05", lower: "0.00", upper: "0.10"}
+    debt: {target: "0.75", lower: "0.60", upper: "0.90"}
+    gold: {target: "0.05", lower: "0.00", upper: "0.07"}
+    cash_liquid: {target: "0.15", lower: "0.05", upper: "0.30"}
+    maximum_product_risk: 4
+    minimum_non_sovereign_rating: AA+
+    issuer_cap: "0.05"
+    instrument_cap: "0.06"
+    sector_cap: "0.08"
+    maximum_modified_duration_years: "3"
+    minimum_five_day_liquidatable: "0.60"
+  P2:
+    profile_id: P2
+    equity: {target: "0.20", lower: "0.10", upper: "0.30"}
+    debt: {target: "0.62", lower: "0.45", upper: "0.78"}
+    gold: {target: "0.06", lower: "0.00", upper: "0.10"}
+    cash_liquid: {target: "0.12", lower: "0.03", upper: "0.25"}
+    maximum_product_risk: 4
+    minimum_non_sovereign_rating: AA
+    issuer_cap: "0.06"
+    instrument_cap: "0.08"
+    sector_cap: "0.10"
+    maximum_modified_duration_years: "4"
+    minimum_five_day_liquidatable: "0.55"
+  P3:
+    profile_id: P3
+    equity: {target: "0.40", lower: "0.28", upper: "0.52"}
+    debt: {target: "0.44", lower: "0.30", upper: "0.58"}
+    gold: {target: "0.08", lower: "0.00", upper: "0.12"}
+    cash_liquid: {target: "0.08", lower: "0.02", upper: "0.20"}
+    maximum_product_risk: 4
+    minimum_non_sovereign_rating: AA-
+    issuer_cap: "0.08"
+    instrument_cap: "0.10"
+    sector_cap: "0.12"
+    maximum_modified_duration_years: "5"
+    minimum_five_day_liquidatable: "0.50"
+  P4:
+    profile_id: P4
+    equity: {target: "0.60", lower: "0.48", upper: "0.72"}
+    debt: {target: "0.27", lower: "0.15", upper: "0.40"}
+    gold: {target: "0.08", lower: "0.00", upper: "0.12"}
+    cash_liquid: {target: "0.05", lower: "0.02", upper: "0.15"}
+    maximum_product_risk: 5
+    minimum_non_sovereign_rating: A
+    issuer_cap: "0.10"
+    instrument_cap: "0.12"
+    sector_cap: "0.15"
+    maximum_modified_duration_years: "6"
+    minimum_five_day_liquidatable: "0.45"
+  P5:
+    profile_id: P5
+    equity: {target: "0.75", lower: "0.62", upper: "0.88"}
+    debt: {target: "0.15", lower: "0.05", upper: "0.28"}
+    gold: {target: "0.06", lower: "0.00", upper: "0.10"}
+    cash_liquid: {target: "0.04", lower: "0.01", upper: "0.12"}
+    maximum_product_risk: 5
+    minimum_non_sovereign_rating: BBB
+    issuer_cap: "0.12"
+    instrument_cap: "0.15"
+    sector_cap: "0.20"
+    maximum_modified_duration_years: "7"
+    minimum_five_day_liquidatable: "0.40"

@@ -1,0 +1,400 @@
+- instrument_id: I-001
+  name: Government Security Short
+  asset_class: debt
+  issuer: Government of India Short
+  sector: Sovereign
+  rating: sovereign
+  product_risk: 1
+  duration_years: '1'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 100000000
+  fee_rate: '0.0002'
+  spread_rate: '0.0005'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-002
+  name: Government Security Medium
+  asset_class: debt
+  issuer: Government of India Medium
+  sector: Sovereign
+  rating: sovereign
+  product_risk: 1
+  duration_years: '5'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 100000000
+  fee_rate: '0.0002'
+  spread_rate: '0.0005'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-003
+  name: Government Security Long
+  asset_class: debt
+  issuer: Government of India Long
+  sector: Sovereign
+  rating: sovereign
+  product_risk: 1
+  duration_years: '10'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 100000000
+  fee_rate: '0.0002'
+  spread_rate: '0.0005'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-004
+  name: North State Development Loan
+  asset_class: debt
+  issuer: North State
+  sector: Sovereign
+  rating: sovereign
+  product_risk: 2
+  duration_years: '6'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 50000000
+  fee_rate: '0.0005'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-005
+  name: South State Development Loan
+  asset_class: debt
+  issuer: South State
+  sector: Sovereign
+  rating: sovereign
+  product_risk: 2
+  duration_years: '6'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 50000000
+  fee_rate: '0.0005'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-006
+  name: Alpha AAA Corporate Bond
+  asset_class: debt
+  issuer: Alpha Finance
+  sector: Financials
+  rating: AAA
+  product_risk: 2
+  duration_years: '3'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 40000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-007
+  name: Beta AAA Corporate Bond
+  asset_class: debt
+  issuer: Beta Finance
+  sector: Financials
+  rating: AAA
+  product_risk: 2
+  duration_years: '3'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 40000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-008
+  name: Cedar AAA Corporate Bond
+  asset_class: debt
+  issuer: Cedar Finance
+  sector: Financials
+  rating: AAA
+  product_risk: 2
+  duration_years: '3'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 40000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-009
+  name: Delta AAA Corporate Bond
+  asset_class: debt
+  issuer: Delta Finance
+  sector: Financials
+  rating: AAA
+  product_risk: 2
+  duration_years: '3'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 40000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-010
+  name: Elm AA+ Corporate Bond
+  asset_class: debt
+  issuer: Elm Industries
+  sector: Industrials
+  rating: AA+
+  product_risk: 3
+  duration_years: '4'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 30000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-011
+  name: Fir AA Corporate Bond
+  asset_class: debt
+  issuer: Fir Industries
+  sector: Industrials
+  rating: AA
+  product_risk: 3
+  duration_years: '4'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 30000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-012
+  name: Grove AA+ Corporate Bond
+  asset_class: debt
+  issuer: Grove Industries
+  sector: Industrials
+  rating: AA+
+  product_risk: 3
+  duration_years: '4'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 30000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-013
+  name: Harbor A Corporate Bond
+  asset_class: debt
+  issuer: Harbor Credit
+  sector: Financials
+  rating: A
+  product_risk: 4
+  duration_years: '5'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 20000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-014
+  name: Indigo BBB Corporate Bond
+  asset_class: debt
+  issuer: Indigo Credit
+  sector: Financials
+  rating: BBB
+  product_risk: 4
+  duration_years: '5'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 20000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-015
+  name: Diversified Target Maturity Fund
+  asset_class: diversified_debt
+  issuer: Sentinel Bond Index
+  sector: Diversified
+  rating: AAA
+  product_risk: 2
+  duration_years: '4'
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 80000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: true
+- instrument_id: I-016
+  name: Sentinel Liquid Fund
+  asset_class: liquid
+  issuer: Sentinel Asset Management
+  sector: Liquid
+  rating: AAA
+  product_risk: 1
+  duration_years: '0'
+  lot_size: 1
+  minimum_ticket_paise: 10000
+  daily_capacity_paise: 100000000
+  fee_rate: '0.0005'
+  spread_rate: '0.0001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-017
+  name: Broad Market Equity ETF
+  asset_class: equity
+  issuer: Sentinel Broad Market Index
+  sector: Diversified
+  rating: AAA
+  product_risk: 3
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 100000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: true
+- instrument_id: I-018
+  name: Large Cap Equity ETF
+  asset_class: equity
+  issuer: Sentinel Large Cap Index
+  sector: Diversified
+  rating: AAA
+  product_risk: 3
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 100000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: true
+- instrument_id: I-019
+  name: Aster Energy Equity
+  asset_class: equity
+  issuer: Aster Holdings
+  sector: Energy
+  rating: AAA
+  product_risk: 4
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 500000
+  daily_capacity_paise: 20000000
+  fee_rate: '0.002'
+  spread_rate: '0.002'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-020
+  name: Birch Financials Equity
+  asset_class: equity
+  issuer: Birch Holdings
+  sector: Financials
+  rating: AAA
+  product_risk: 4
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 500000
+  daily_capacity_paise: 20000000
+  fee_rate: '0.002'
+  spread_rate: '0.002'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-021
+  name: Cobalt Healthcare Equity
+  asset_class: equity
+  issuer: Cobalt Holdings
+  sector: Healthcare
+  rating: AAA
+  product_risk: 4
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 500000
+  daily_capacity_paise: 20000000
+  fee_rate: '0.002'
+  spread_rate: '0.002'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-022
+  name: Dune Industrials Equity
+  asset_class: equity
+  issuer: Dune Holdings
+  sector: Industrials
+  rating: AAA
+  product_risk: 4
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 500000
+  daily_capacity_paise: 20000000
+  fee_rate: '0.002'
+  spread_rate: '0.002'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-023
+  name: Ember Technology Equity
+  asset_class: equity
+  issuer: Ember Holdings
+  sector: Technology
+  rating: AAA
+  product_risk: 4
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 500000
+  daily_capacity_paise: 20000000
+  fee_rate: '0.002'
+  spread_rate: '0.002'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false
+- instrument_id: I-024
+  name: Mid Cap Index ETF
+  asset_class: equity
+  issuer: Sentinel Mid Cap Index
+  sector: Diversified
+  rating: AAA
+  product_risk: 5
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 40000000
+  fee_rate: '0.002'
+  spread_rate: '0.002'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: true
+- instrument_id: I-025
+  name: Gold ETF
+  asset_class: gold
+  issuer: Sentinel Gold Trust
+  sector: Gold
+  rating: AAA
+  product_risk: 3
+  duration_years: null
+  lot_size: 1
+  minimum_ticket_paise: 100000
+  daily_capacity_paise: 50000000
+  fee_rate: '0.001'
+  spread_rate: '0.001'
+  price_collar: '0.02'
+  liquidity_haircut_pct: '0'
+  diversified: false

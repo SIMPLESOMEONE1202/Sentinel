@@ -1,0 +1,42 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Frontend dependencies and generated output
+node_modules/
+src/ui/dist/
+dist/
+
+# Local runs, databases, and logs
+.test-tmp/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-*
+*.db-*
+*.log
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
