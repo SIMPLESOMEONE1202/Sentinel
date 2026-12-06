@@ -1,9 +1,10 @@
 # Yubi Engineering Campus Challenge — Sentinel V2
 
-**Candidate:** Rudra Raj Krishna  
-**College:** Vellore Institute of Technology Chennai  
-**College Roll Number:** 23BRS1272  
-**Problem Statement:** Problem 5 – Compliance-by-Construction Autonomous Portfolio Management
+Problem Number & Title: Problem 5 – Compliance-by-Construction Autonomous Portfolio Management
+Candidate Name: Rudra Raj Krishna
+Institution & Roll Identifier: Vellore Institute of Technology Chennai | 23BRS1272
+GitHub Repository Link: https://github.com/SIMPLESOMEONE1202/Sentinel
+Target Commit Hash: 873ab57d443b740cc06f7592b2fecc62343c6616
 
 ## Problem Definition
 
