@@ -85,16 +85,22 @@ flowchart LR
 
 ## Setup on Windows PowerShell
 
-Install Python 3.12 and Node.js with npm, then run from the repository root:
+Install Python 3.12 and Node.js with npm. From a clean checkout, run from the repository root:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup.ps1
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --disable-pip-version-check -r .\requirements.lock
+.\.venv\Scripts\python.exe -m pip install --disable-pip-version-check --no-deps --no-build-isolation -e .
 Push-Location .\src\ui
 npm.cmd ci
 Pop-Location
 ```
 
-Package installation needs access to the configured package registries. Normal simulation and tests use synthetic local data and do not need network access.
+`requirements.lock` pins the Python 3.12 runtime and test dependencies, including transitive packages and the setuptools build backend. Install it before installing the editable project with `--no-build-isolation` so the locked setuptools version builds the package. `src/ui/package-lock.json` records the exact frontend dependency tree and integrity hashes; use `npm ci`, not `npm install`, to reproduce it. `scripts/setup.ps1` performs the Python commands above; frontend dependencies are installed separately with `npm ci` in `src/ui`. Initial installation requires access to the configured package registries. Normal simulation and tests use synthetic local data and do not need network access.
+
+The lockfile install was verified in a new Python 3.12.10 environment with pip 25.0.1. The frontend lock was verified with Node.js 22.8.0 and npm 10.8.2. The latest backend test run reported 50 passed and the frontend test run reported 9 passed; TypeScript checking and the production build passed. `npm ci` reported 0 vulnerabilities. The production build emits a non-failing large-chunk advisory.
+
+When adding or changing Python dependencies, update `pyproject.toml`, regenerate `requirements.lock` from a validated Python 3.12 environment, and verify a clean locked install before committing. Do not edit transitive pins without resolving and testing the full environment.
 
 ## Tests and production build
 
@@ -121,11 +127,25 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-frontend.ps1
 
 ## Run Sentinel
 
+### Interactive application
+
+Prerequisites: Windows PowerShell, Python 3.12 with the backend dependencies installed from `requirements.lock` (see Setup above), and Node.js/npm. The launcher installs frontend dependencies with `npm ci` if needed, builds the React production bundle, then starts FastAPI. From the repository root, run this single line:
+
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run.ps1
 ```
 
-Open `http://127.0.0.1:8000`. The API reference is at `http://127.0.0.1:8000/docs`. To choose a local SQLite run database:
+On each launcher start, FastAPI creates exactly one new 504-day baseline run through the run controller; it does not resume or duplicate a prior run. The launcher opens the dashboard in your default browser when the API is ready. The React dashboard polls stored run status and refreshes the selected page as completed-day counts change. The dashboard is served at [http://127.0.0.1:8000](http://127.0.0.1:8000), and the API health endpoint is [http://127.0.0.1:8000/api/health](http://127.0.0.1:8000/api/health). FastAPI remains running after the simulation completes; press Ctrl+C in the PowerShell window to stop it.
+
+### Automated submission demonstration
+
+The evaluation script runs a two-day sample, verifies the audit, and shuts down automatically. It is separate from the interactive launcher above:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\submission-demo.ps1
+```
+
+The API reference is at `http://127.0.0.1:8000/docs`. To choose a local SQLite run database:
 
 ```powershell
 $env:SENTINEL_DB_PATH = (Join-Path (Get-Location) 'sentinel_runs.sqlite')

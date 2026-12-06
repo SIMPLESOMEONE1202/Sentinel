@@ -100,7 +100,13 @@ class RunController:
             engine.audit_store.close()
 
 
-def create_app(database_path: str | Path | None = None, *, frontend_dist: str | Path | None = None) -> FastAPI:
+def create_app(
+    database_path: str | Path | None = None,
+    *,
+    frontend_dist: str | Path | None = None,
+    auto_start_baseline: bool = False,
+    auto_start_days: int = TRADING_DAYS,
+) -> FastAPI:
     configured_path = database_path or os.environ.get("SENTINEL_DB_PATH") or os.environ.get(
         "SENTINEL_DATABASE_PATH", "sentinel_runs.sqlite"
     )
@@ -109,6 +115,8 @@ def create_app(database_path: str | Path | None = None, *, frontend_dist: str | 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         controller.startup()
+        if auto_start_baseline:
+            controller.start_run(RunRequest(total_days=auto_start_days))
         yield
         controller.shutdown()
 

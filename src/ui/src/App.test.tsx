@@ -107,6 +107,14 @@ describe('Sentinel dashboard', () => {
     expect(screen.getByText('Original chain unchanged:')).toBeInTheDocument();
   });
 
+  it('defers full audit verification while a selected run is still active', async () => {
+    vi.spyOn(api, 'runs').mockResolvedValue({ items: [{ ...run, status: 'running', completed_days: 1 }] });
+    window.history.pushState({}, '', '/audit');
+    render(<App />);
+    expect(await screen.findByText('Audit pending')).toBeInTheDocument();
+    expect(api.audit).not.toHaveBeenCalled();
+  });
+
   it('shows explicit empty and API error states', async () => {
     vi.spyOn(api, 'runs').mockResolvedValue({ items: [] });
     render(<App />);

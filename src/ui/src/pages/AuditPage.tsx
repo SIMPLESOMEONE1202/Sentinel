@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useState } from 'react';
 import { api } from '../api';
-import type { Audit, TamperResult } from '../types';
+import type { Audit, RunItem, TamperResult } from '../types';
 import { EmptyState, ErrorState, LoadingState, Metric, Panel, SectionHeading, StatusBadge } from '../components';
 
-export function AuditPage({ runId }: { runId: string }) {
+export function AuditPage({ runId, runStatus }: { runId: string; runStatus: RunItem['status'] | 'none' }) {
   const [audit, setAudit] = useState<Audit | null>(null);
   const [tamper, setTamper] = useState<TamperResult | null>(null);
   const [verifiedAt, setVerifiedAt] = useState('');
@@ -12,11 +12,12 @@ export function AuditPage({ runId }: { runId: string }) {
   const [error, setError] = useState('');
   const load = useCallback(async () => {
     if (!runId) { setAudit(null); setLoading(false); setError(''); return; }
+    if (runStatus === 'queued' || runStatus === 'running') { setAudit(null); setLoading(false); setError(''); return; }
     setLoading(true); setError('');
     try { setAudit(await api.audit(runId)); }
     catch (cause) { setError(cause instanceof Error ? cause.message : 'Unable to load audit data.'); }
     finally { setLoading(false); }
-  }, [runId]);
+  }, [runId, runStatus]);
   useEffect(() => { setTamper(null); setVerifiedAt(''); void load(); }, [load]);
   async function verify() {
     if (!runId) return;
@@ -33,6 +34,7 @@ export function AuditPage({ runId }: { runId: string }) {
     finally { setBusy(null); }
   }
   if (!runId) return <EmptyState title="No simulation run selected" detail="Select a saved run to inspect or verify its event chain." />;
+  if (runStatus === 'queued' || runStatus === 'running') return <EmptyState title="Audit pending" detail="Integrity verification and portfolio replay are available after the selected run ends." />;
   if (loading) return <LoadingState label="Loading audit record…" />;
   if (error && !audit) return <ErrorState message={error} retry={() => void load()} />;
   if (!audit) return null;

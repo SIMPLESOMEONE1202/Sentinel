@@ -53,6 +53,10 @@ export default function App() {
 
   useEffect(() => { void refreshRuns(); }, [refreshRuns]);
   useEffect(() => {
+    const interval = window.setInterval(() => { void refreshRuns(); }, 1000);
+    return () => window.clearInterval(interval);
+  }, [refreshRuns]);
+  useEffect(() => {
     const onPopState = () => setRoute(routeFromLocation());
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
@@ -71,6 +75,7 @@ export default function App() {
   };
 
   const title = pages.find(item => item.id === route.page)?.title || 'Portfolio Overview';
+  const pageKey = `${route.page}:${runId}:${currentRun?.status || 'none'}`;
   return <div className="app-shell">
     <aside className="sidebar">
       <div className="brand"><span className="brand-mark">S</span><div><strong>Sentinel</strong><small>Portfolio oversight</small></div></div>
@@ -91,11 +96,11 @@ export default function App() {
       <div className="content-area">
         {runsError && <ErrorState message={runsError} retry={() => { setRunsLoading(true); void refreshRuns(); }} />}
         {runsLoading ? <LoadingState label="Connecting to Sentinel API…" /> : !runsError && <>
-          {route.page === 'overview' && <OverviewPage runId={runId} onOpenClient={id => navigate('clients', id)} onStart={() => navigate('simulation')} />}
-          {route.page === 'clients' && <ClientPage runId={runId} selectedClientId={route.clientId} onSelectClient={id => navigate('clients', id)} />}
-          {route.page === 'decisions' && <DecisionsPage runId={runId} />}
-          {route.page === 'simulation' && <SimulationPage run={currentRun} anyRunActive={anyRunActive} onRunCreated={onRunCreated} refreshRuns={refreshRuns} onCompleted={onRunCompleted} />}
-          {route.page === 'audit' && <AuditPage runId={runId} />}
+          {route.page === 'overview' && <OverviewPage key={pageKey} runId={runId} onOpenClient={id => navigate('clients', id)} onStart={() => navigate('simulation')} />}
+          {route.page === 'clients' && <ClientPage key={pageKey} runId={runId} selectedClientId={route.clientId} onSelectClient={id => navigate('clients', id)} />}
+          {route.page === 'decisions' && <DecisionsPage key={pageKey} runId={runId} />}
+          {route.page === 'simulation' && <SimulationPage key={pageKey} run={currentRun} anyRunActive={anyRunActive} onRunCreated={onRunCreated} refreshRuns={refreshRuns} onCompleted={onRunCompleted} />}
+          {route.page === 'audit' && <AuditPage key={pageKey} runId={runId} runStatus={currentRun?.status || 'none'} />}
         </>}
       </div>
     </main>

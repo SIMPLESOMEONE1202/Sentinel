@@ -11,6 +11,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from sentinel.api import create_app
+from sentinel.simulation import SimulationEngine
 
 
 @pytest.fixture
@@ -87,6 +88,36 @@ def test_run_history_survives_application_restart(api_dir):
     with TestClient(second) as client:
         assert client.get(f"/api/runs/{run_id}").json()["status"] == "completed"
         assert client.get(f"/api/runs/{run_id}/audit").json()["integrity"]["valid"] is True
+
+
+def test_launcher_autostarts_exactly_one_fresh_baseline(api_dir, monkeypatch):
+    started = []
+
+    class PassedAudit:
+        passed = True
+        findings = ()
+
+    class CompletedRun:
+        audit_report = PassedAudit()
+
+    def complete_immediately(self, days):
+        started.append((self.run_id, days))
+        return CompletedRun()
+
+    monkeypatch.setattr(SimulationEngine, "run", complete_immediately)
+    app = create_app(api_dir / "launcher.sqlite", auto_start_baseline=True)
+    with TestClient(app) as client:
+        runs = client.get("/api/runs").json()["items"]
+        assert len(runs) == 1
+        run = runs[0]
+        assert run["scenario"] == "baseline"
+        assert run["seed"] == 20270104
+        assert run["total_days"] == 504
+        assert run["status"] in {"queued", "running", "completed"}
+
+        _wait_for(client, run["run_id"])
+        assert len(client.get("/api/runs").json()["items"]) == 1
+        assert started == [(run["run_id"], 504)]
 
 
 def test_only_one_run_can_be_active(api_dir, monkeypatch):
